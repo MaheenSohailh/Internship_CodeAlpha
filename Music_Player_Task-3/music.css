@@ -1,0 +1,35 @@
+.music {
+  width: 300px;
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  font-family: sans-serif;
+
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 20px;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+#progress, #volume { flex:1; margin: 0 10px; }
+
+#bgVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  object-fit: cover;
+  z-index: -1; 
+}
+
+.rotating { animation: rotate 5s linear infinite; }
+@keyframes rotate { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+.moving-heading { display:inline-block; animation: slide-left 4s linear infinite; }
+@keyframes slide-left { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }

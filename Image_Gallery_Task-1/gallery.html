@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="https://imgs.search.brave.com/yOLkAkkW2uyq-oUPglIQcqpIPIQHrJMQrTSHnIZ0rlw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZS11cy5zYW1zdW5n/LmNvbS9TYW1zdW5n/VVMvc3VwcG9ydC9z/b2x1dGlvbnMvbW9i/aWxlL2FwcHMvQVBQ/U19HQUxMRVJZX1Zp/ZXctYW5kLWVkaXQt/cGljdHVyZXMtYW5k/LXZpZGVvcy5qcGc" type="image/x-icon">
+
+<link rel="stylesheet" href="./gallery.css">
+<title>Image Gallery</title>
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('animal')">Animals</button>
+    <button onclick="filterImages('car')">Cars</button>
+    <button onclick="filterImages('furniture')">Furniture</button>
+</div>
+
+<div class="gallery" id="gallery"></div>
+
+<div class="pop" id="pop">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img id="pop-img">
+    
+    <div class="bottom"> 
+        <button onclick="prevImage()">Back</button>
+        <button onclick="nextImage()">Next</button>
+    </div>
+</div>
+
+<script src="./gallery.js"></script>
+</body>
+</html>
